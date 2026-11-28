@@ -76,6 +76,6 @@ I build scalable web applications, orchestration platforms, and terminal automat
 
 ### Connect
 
-- 💼 **LinkedIn:** [linkedin.com/in/ayyoub-amroune](https://linkedin.com/in/ayyoub-amroune)
-- 📧 **Email:** [officialayyoubamr@gmail.com](mailto:officialayyoubamr@gmail.com)
-- 🌍 **Languages:** Arabic (Native) • French (B2) • English (Fluent)
+-  **LinkedIn:** [linkedin.com/in/ayyoub-amroune](https://linkedin.com/in/ayyoub-amroune)
+-  **Email:** [officialayyoubamr@gmail.com](mailto:officialayyoubamr@gmail.com)
+-  **Languages:** Arabic (Native) • French (B2) • English (Fluent)
