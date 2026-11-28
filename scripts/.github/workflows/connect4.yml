@@ -1,0 +1,38 @@
+name: Community Connect 4
+
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  play-move:
+    if: startsWith(github.event.issue.title, 'connect4|')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Process Connect 4 move
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          PLAYER: ${{ github.event.issue.user.login }}
+        run: python3 scripts/connect4.py
+
+      - name: Commit updated board
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md game_state.json
+          git diff --staged --quiet || git commit -m "🎮 Connect 4 move by @${{ github.event.issue.user.login }}"
+          git push
+
+      - name: Close move issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue close "${{ github.event.issue.number }}" \
+            --comment "Thanks for playing, @${{ github.event.issue.user.login }}! Your move has been updated on the profile README."
