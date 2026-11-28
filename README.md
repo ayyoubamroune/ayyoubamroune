@@ -67,22 +67,11 @@ I build scalable web applications, orchestration platforms, and terminal automat
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayyoubamroune&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
-<!-- CONNECT4:START -->
-### 🎮 Community Connect 4
-
-**Status:** Game on! Click any column below to drop your disc.
-**Next Turn:** 🔴 • **Moves Played:** 0
-
-| [1️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C1&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%201%21) | [2️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C2&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%202%21) | [3️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C3&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%203%21) | [4️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C4&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%204%21) | [5️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C5&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%205%21) | [6️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C6&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%206%21) | [7️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C7&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%207%21) |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-
-<!-- CONNECT4:END -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayyoubamroune/ayyoubamroune/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayyoubamroune/ayyoubamroune/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ayyoubamroune/ayyoubamroune/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 ### Connect
 
