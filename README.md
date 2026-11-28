@@ -75,7 +75,7 @@ I build scalable web applications, orchestration platforms, and terminal automat
 </picture>
 
 <!-- CONNECT4:START -->
-### 🎮 Community Connect 4
+### Community Connect 4
 
 **Status:** Game on! Click any column below to drop your disc.
 **Next Turn:** 🔴 • **Moves Played:** 0
