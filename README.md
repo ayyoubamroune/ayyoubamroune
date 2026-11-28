@@ -74,8 +74,25 @@ I build scalable web applications, orchestration platforms, and terminal automat
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ayyoubamroune/ayyoubamroune/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
+<!-- CONNECT4:START -->
+### 🎮 Community Connect 4
+
+**Status:** Game on! Click any column below to drop your disc.
+**Next Turn:** 🔴 • **Moves Played:** 0
+
+| [1️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C1&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%201%21) | [2️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C2&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%202%21) | [3️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C3&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%203%21) | [4️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C4&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%204%21) | [5️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C5&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%205%21) | [6️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C6&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%206%21) | [7️⃣](https://github.com/ayyoubamroune/ayyoubamroune/issues/new?title=connect4%7Cmove%7C7&body=Click%20%27Submit%20new%20issue%27%20below%20to%20drop%20your%20disc%20in%20Column%207%21) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+
+<!-- CONNECT4:END -->
+
 ### Connect
 
--  **LinkedIn:** [linkedin.com/in/ayyoub-amroune](https://linkedin.com/in/ayyoub-amroune)
--  **Email:** [officialayyoubamr@gmail.com](mailto:officialayyoubamr@gmail.com)
+-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="16" height="16" alt="LinkedIn" />  **LinkedIn:** [linkedin.com/in/ayyoub-amroune](https://linkedin.com/in/ayyoub-amroune)
+-<img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" height="16" alt="Gmail" />  **Email:** [officialayyoubamr@gmail.com](mailto:officialayyoubamr@gmail.com)
 -  **Languages:** Arabic (Native) • French (B2) • English (Fluent)
