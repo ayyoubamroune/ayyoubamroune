@@ -93,6 +93,6 @@ I build scalable web applications, orchestration platforms, and terminal automat
 
 ### Connect
 
--<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="16" height="16" alt="LinkedIn" />  **LinkedIn:** [linkedin.com/in/ayyoub-amroune](https://linkedin.com/in/ayyoub-amroune)
--<img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" height="16" alt="Gmail" />  **Email:** [officialayyoubamr@gmail.com](mailto:officialayyoubamr@gmail.com)
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="16" height="16" alt="LinkedIn" />  **LinkedIn:** [linkedin.com/in/ayyoub-amroune](https://linkedin.com/in/ayyoub-amroune)
+- <img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" height="16" alt="Gmail" />  **Email:** [officialayyoubamr@gmail.com](mailto:officialayyoubamr@gmail.com)
 -  **Languages:** Arabic (Native) • French (B2) • English (Fluent)
