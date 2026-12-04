@@ -19,7 +19,7 @@ I build scalable web applications, orchestration platforms, and terminal automat
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Orqis** | Web-based orchestration platform for coordinating workflows, services, and automated pipelines. | `Next.js` `TypeScript` `Tailwind CSS` `Vercel` | [Live Demo](https://ncs-hack1.vercel.app) |
+| **Orqis** | Web-based orchestration platform for coordinating workflows, services, and automated pipelines. | `Next.js` `TypeScript` `Tailwind CSS` `Vercel` | [GitHub](https://github.com/mohamed-younes16/ncs-hack1) |
 | **La7agli** | Last-mile delivery marketplace featuring an admin portal and real-time dispatch dashboard for driver routing and order operations. | `React` `React Router` `Tailwind CSS` `PHP` | [GitHub](https://github.com/ayyoubamroune/la7agli) |
 | **Strata Cloud Platform** | Multi-tenant SaaS architecture with role-based authentication, database modeling, and billing integration. | `Next.js` `TypeScript` `Prisma` `PostgreSQL` `Stripe` | [GitHub](https://github.com/ayyoubamroune/strata-cloud) |
 | **B2B Outreach Automation CLI** | Terminal-driven Python and Bash scripts for automated email outreach workflows and campaign tracking. | `Python` `Bash` `Linux` | — |
